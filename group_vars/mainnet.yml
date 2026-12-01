@@ -64,10 +64,10 @@ humans:
 gravity:
   chain_id: gravity-bridge-3
   validator:
-    version: v1.14.2
+    version: v1.14.5
   snapshot_url: https://snapshots.polkachu.com/snapshots/gravity/gravity_15740467.tar.lz4
   orchestrator:
-    version: v1.14.2
+    version: v1.14.5
   node_grpc_address: http://localhost:13090
   public_api_address: https://gravity-api.polkachu.com
 
@@ -141,7 +141,7 @@ cosmoshub:
   chain_id: cosmoshub-4
   genesis_url: https://server-1.itrocket.net/mainnet/cosmoshub/genesis.json
   validator:
-    version: v29.1.0
+    version: v29.2.0
     wasmvm:
       version: v2.3.6
   snapshot_url: https://snapshots.polkachu.com/snapshots/cosmos/cosmos_33189656.tar.lz4
