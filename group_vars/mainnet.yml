@@ -64,10 +64,10 @@ humans:
 gravity:
   chain_id: gravity-bridge-3
   validator:
-    version: v1.14.2
+    version: v1.14.5
   snapshot_url: https://snapshots.polkachu.com/snapshots/gravity/gravity_15740467.tar.lz4
   orchestrator:
-    version: v1.14.2
+    version: v1.14.5
   node_grpc_address: http://localhost:13090
   public_api_address: https://gravity-api.polkachu.com
 
