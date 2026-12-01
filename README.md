@@ -164,6 +164,8 @@ vault:
 
 **Note**: The default value for `fetch_validator_keys` is false, which disables fetching keys from Hashicorp Vault.
 
+**Note**: The double sign check (`double_sign_check_height` in `config.toml`) is on by default: 10 blocks for validators, 0 for fullnodes. Pass `-e "double_sign_check=false"` to turn it off (set it to 0), or `-e "double_sign_check=true"` to turn it back on. A coordinated update (`-e "upgrade_height=<height>"`) sets it to 0 during the upgrade and back to 10 once the chain is 200 blocks past the upgrade height, even with `double_sign_check=false`.
+
 After you run the playbook, it will ask for confirmation, displaying all the variables and the IP address or DNS of the server you are going to deploy.
 
 Example output:

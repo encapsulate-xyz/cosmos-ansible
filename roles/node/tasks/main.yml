@@ -21,6 +21,12 @@
   ansible.builtin.set_fact:
     node_peers: "{{ lookup('file', 'files/{{ env }}/{{ project }}/peers.txt').splitlines() | join(',') }}"
 
+# -e double_sign_check=false sets double_sign_check_height to 0 in config.toml; true keeps the default (10 for a validator).
+- name: Turn off the double sign check
+  ansible.builtin.set_fact:
+    node_type_settings: "{{ node_type_settings | combine({'double_sign_check_height': {type: 0}}, recursive=true) }}"
+  when: not (double_sign_check | default(true, true) | bool) # an empty value keeps the check on
+
 - name: Include user creation task
   ansible.builtin.include_tasks: tasks/create_user_and_directories.yml
   vars:
