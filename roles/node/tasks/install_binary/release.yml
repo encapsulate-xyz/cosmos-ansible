@@ -1,0 +1,50 @@
+---
+# Stages the chain's binary from where node_release[project] in vars/main.yml says it is: the release under
+# source_url, or the secret build under the private source URL with fetch_secret_binaries.
+- name: Install the binary
+  vars:
+    node_release_secret: "{{ fetch_secret_binaries | default(false) | bool and node_release[project].secret is defined }}"
+    node_release_entry: "{{ node_release[project] | combine(node_release[project].secret if node_release_secret else {}) }}"
+    node_release_url: >-
+      {{ vault.external[project].private_source_url if node_release_secret
+      else lookup('vars', project)[type].source_url }}/{{ node_release_entry.path }}
+    node_release_tmp_dir: "{{ tmp_dir }}/{{ service_identifier }}"
+    node_release_file: "{{ node_release_tmp_dir }}/{{ node_release_entry.path | basename }}"
+  block:
+    - name: Create a tmp directory
+      ansible.builtin.file:
+        path: "{{ node_release_tmp_dir }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0755"
+
+    - name: Download the binary
+      ansible.builtin.get_url:
+        url: "{{ node_release_url }}"
+        dest: "{{ node_release_file }}"
+        owner: root
+        group: root
+        mode: "0644"
+
+    - name: Extract the archive
+      ansible.builtin.unarchive:
+        src: "{{ node_release_file }}"
+        dest: "{{ node_release_tmp_dir }}"
+        remote_src: true
+      when: node_release_entry.binary is defined
+
+    - name: Stage the binary
+      ansible.builtin.copy:
+        src: "{{ (node_release_tmp_dir ~ '/' ~ node_release_entry.binary) if node_release_entry.binary is defined else node_release_file }}"
+        dest: "{{ node_staged_binary }}"
+        remote_src: true
+        owner: root
+        group: root
+        mode: "0755"
+
+  always:
+    - name: Remove the tmp directory
+      ansible.builtin.file:
+        path: "{{ node_release_tmp_dir }}"
+        state: absent

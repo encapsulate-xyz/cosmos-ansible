@@ -27,16 +27,12 @@ althea:
   chain_id: althea_258432-1
   validator:
     version: v1.6.3
-    go:
-      version: 1.23.5
   snapshot_url: https://snapshots.polkachu.com/snapshots/althea/althea_4526012.tar.lz4
 
 c4e:
   chain_id: perun-1
   validator:
     version: v1.4.3
-    go:
-      version: 1.23.5
     wasmvm:
       version: v1.5.2
   snapshot_url: https://snapshots-1.stake-town.com/c4e/perun-1_latest.tar.lz4
@@ -45,20 +41,14 @@ gitopia:
   chain_id: gitopia
   validator:
     version: v6.0.0
-    go:
-      version: 1.23.5
   fullnode:
     version: v6.0.0
-    go:
-      version: 1.23.5
   snapshot_url: https://snapshots.polkachu.com/snapshots/gitopia/gitopia_33698742.tar.lz4
 
 humans:
   chain_id: humans_1089-1
   validator:
-    version: master  # unpinned: upstream cuts few release tags (latest v1.0.0 == master HEAD), so we track master
-    go:
-      version: 1.23.5
+    version: v1.0.0
   snapshot_url: https://snapshots.polkachu.com/snapshots/humans/humans_9428312.tar.lz4
 
 gravity:
@@ -75,8 +65,6 @@ sommelier:
   chain_id: sommelier-3
   validator:
     version: v10.0.2
-    go:
-      version: 1.23.5
   snapshot_url: https://snapshots.polkachu.com/snapshots/sommelier/sommelier_18741706.tar.lz4
   orchestrator:
     version: v4.2.7
@@ -89,8 +77,6 @@ ixo:
   chain_id: ixo-5
   validator:
     version: v8.0.0
-    go:
-      version: 1.23.5
     wasmvm:
       version: v1.5.4
   snapshot_url: https://server-1.stavr.tech/Mainnet/Ixo/ixo-snap-2.tar.lz4
@@ -99,14 +85,10 @@ terra:
   chain_id: phoenix-1
   validator:
     version: v2.22.0
-    go:
-      version: 1.23.5
     wasmvm:
       version: v2.2.9
   fullnode:
     version: v2.22.0
-    go:
-      version: 1.23.5
     wasmvm:
       version: v2.2.9
   snapshot_url: https://snapshots.polkachu.com/snapshots/terra/terra_14374222.tar.lz4
@@ -115,8 +97,6 @@ passage:
   chain_id: passage-2
   validator:
     version: v4.1.0
-    go:
-      version: 1.25.14
     wasmvm:
       version: v2.2.9
   snapshot_url: https://snapshots.polkachu.com/snapshots/passage/passage_12539367.tar.lz4

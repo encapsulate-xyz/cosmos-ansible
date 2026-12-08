@@ -52,13 +52,13 @@ cosmoshub:
 
 humans:
   validator:
-    source_url: https://github.com/humansdotai/humans
+    source_url: https://github.com/humansdotai/humans/releases/download
     ports:
       prefix: 106
 
 c4e:
   validator:
-    source_url: https://github.com/chain4energy/c4e-chain
+    source_url: https://github.com/chain4energy/c4e-chain/releases/download
     ports:
       prefix: 112
 
@@ -90,17 +90,17 @@ pell:
 
 althea:
   validator:
-    source_url: https://github.com/AltheaFoundation/althea-L1
+    source_url: https://github.com/AltheaFoundation/althea-L1/releases/download
     ports:
       prefix: 124
 
 gitopia:
   validator:
-    source_url: https://github.com/gitopia/gitopia
+    source_url: https://github.com/gitopia/gitopia/releases/download
     ports:
       prefix: 128
   fullnode:
-    source_url: https://github.com/gitopia/gitopia
+    source_url: https://github.com/gitopia/gitopia/releases/download
     ports:
       prefix: 129
 
@@ -114,7 +114,7 @@ gravity:
 
 sommelier:
   validator:
-    source_url: https://github.com/PeggyJV/sommelier
+    source_url: https://github.com/PeggyJV/sommelier/releases/download
     ports:
       prefix: 132
   orchestrator:
@@ -124,23 +124,23 @@ sommelier:
 
 ixo:
   validator:
-    source_url: https://github.com/ixofoundation/ixo-blockchain
+    source_url: https://github.com/ixofoundation/ixo-blockchain/releases/download
     ports:
       prefix: 134
 
 terra:
   validator:
-    source_url: https://github.com/phoenix-directive/core
+    source_url: https://github.com/phoenix-directive/core/releases/download
     ports:
       prefix: 144
   fullnode:
-    source_url: https://github.com/phoenix-directive/core
+    source_url: https://github.com/phoenix-directive/core/releases/download
     ports:
       prefix: 145
 
 passage:
   validator:
-    source_url: https://github.com/envadiv/Passage3D
+    source_url: https://github.com/envadiv/Passage3D/releases/download
     ports:
       prefix: 146
 
