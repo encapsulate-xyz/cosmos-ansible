@@ -32,6 +32,57 @@ node_service_default_binary_name:
   lumera: lumerad
   cosmoshub: gaiad
 
+# Where install_binary/release.yml gets each chain's binary; agoric builds its own (install_binary/agoric.yml).
+#   path: the file under <project>.<type>.source_url
+#   binary: the binary's path in the file when it is an archive; without it, the file is the binary
+#   the file is checked against <project>.<type>.sha256, the sha256 of the amd64 file set next to the version
+#   secret: the chain has a secret build, used with fetch_secret_binaries: it is under
+#     vault.external.<project>.private_source_url, at path and binary unless secret overrides them,
+#     and is not checked against a checksum
+node_release_tag: "{{ lookup('vars', project)[type].version }}"
+node_release_version: "{{ node_release_tag | regex_replace('^v', '') }}"
+node_release_arch: "{{ ansible_architecture | replace('aarch64', 'arm64') }}" # x86_64 or arm64
+node_release:
+  althea:
+    path: "{{ node_release_tag }}/althea-linux-{{ system_architecture }}"
+  axelar:
+    path: "{{ node_release_tag }}/axelard-linux-{{ system_architecture }}-{{ node_release_tag }}-static"
+    secret: {}
+  c4e:
+    path: "{{ node_release_tag }}/c4ed_{{ node_release_tag }}_linux_{{ system_architecture }}.tar.gz"
+    binary: c4ed
+  cosmoshub:
+    path: "{{ node_release_tag }}/gaiad-{{ node_release_tag }}-linux-{{ system_architecture }}"
+    secret:
+      path: "{{ node_release_tag }}/gaiad-linux-{{ system_architecture }}.tar.gz"
+      binary: gaiad-linux-{{ system_architecture }}/gaiad
+  gitopia:
+    path: "{{ node_release_tag }}/gitopiad_{{ node_release_version }}_linux_{{ system_architecture }}.tar.gz"
+    binary: gitopiad
+  gravity:
+    path: "{{ node_release_tag }}/gravity-linux-{{ system_architecture }}"
+  humans:
+    path: "{{ node_release_tag }}/humans_{{ node_release_version }}_Linux_{{ node_release_arch }}.tar.gz"
+    binary: bin/humansd
+  ixo:
+    path: "{{ node_release_tag }}/ixod-{{ node_release_version }}-linux-{{ system_architecture }}"
+    secret:
+      path: ixod
+  lumera:
+    path: "{{ node_release_tag }}/lumera_{{ node_release_tag }}_linux_{{ system_architecture }}.tar.gz"
+    binary: lumerad
+  passage:
+    path: "{{ node_release_tag }}/passage-{{ node_release_version }}-linux-{{ system_architecture }}"
+  pell:
+    path: "{{ node_release_tag }}/pellcored-{{ node_release_tag }}-linux-{{ system_architecture }}"
+  sommelier:
+    path: "{{ node_release_tag }}/sommelier_{{ node_release_version }}_linux_{{ system_architecture }}.tar.gz"
+    binary: sommelier
+  terra:
+    path: "{{ node_release_tag }}/terra_{{ node_release_version }}_Linux_{{ node_release_arch }}.tar.gz"
+    binary: terrad
+    secret: {}
+
 node_status_endpoint: status
 node_rpc_host: localhost
 

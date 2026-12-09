@@ -1,11 +1,7 @@
 ---
-- name: Handle Install binary task
-  block:
-    - name: Include project-specific install binary task
-      ansible.builtin.include_tasks: "{{ project }}.yml"
-  rescue:
-    - name: Include default install binary task
-      ansible.builtin.include_tasks: default.yml
+# chains in node_release (vars/main.yml) download their binary; the rest have their own task, like agoric's build
+- name: Include install binary task
+  ansible.builtin.include_tasks: "{{ 'release.yml' if project in node_release else project ~ '.yml' }}"
 
 - name: Wait for the upgrade height before swapping the binary
   ansible.builtin.include_tasks: "{{ role_path }}/tasks/poll_height.yml"
