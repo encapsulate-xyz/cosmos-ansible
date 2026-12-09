@@ -127,9 +127,9 @@ lumera:
     version: v1.23.0
     wasmvm:
       version: v3.0.8
-  snapshot_url: https://snapshots.polkachu.com/snapshots/lumera/lumera_863081.tar.lz4
+  snapshot_url: https://snapshots.polkachu.com/snapshots/lumera/lumera_8196114.tar.lz4
   supernode:
-    version: v2.0.0-alpha
+    version: v2.8.0
     identity:
     grpc_addr: localhost:15090
   fullnode:
