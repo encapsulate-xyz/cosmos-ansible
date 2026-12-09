@@ -27,12 +27,14 @@ althea:
   chain_id: althea_258432-1
   validator:
     version: v1.6.3
+    sha256: f388f2e1bb09a65dd70d607df6f7bc8a293786b15a13a929b02b2e8cb706ca3c
   snapshot_url: https://snapshots.polkachu.com/snapshots/althea/althea_4526012.tar.lz4
 
 c4e:
   chain_id: perun-1
   validator:
     version: v1.4.3
+    sha256: f6b272ae4898a03afc76ea38564b999355bfd6aeb2c92e85c151af63fc9cbf38
     wasmvm:
       version: v1.5.2
   snapshot_url: https://snapshots-1.stake-town.com/c4e/perun-1_latest.tar.lz4
@@ -41,20 +43,24 @@ gitopia:
   chain_id: gitopia
   validator:
     version: v6.0.0
+    sha256: 91092be5dbeb54ec7f315ed77715e2e0b76be9e94d1fb1953233634746cdeb3c
   fullnode:
     version: v6.0.0
+    sha256: 91092be5dbeb54ec7f315ed77715e2e0b76be9e94d1fb1953233634746cdeb3c
   snapshot_url: https://snapshots.polkachu.com/snapshots/gitopia/gitopia_33698742.tar.lz4
 
 humans:
   chain_id: humans_1089-1
   validator:
     version: v1.0.0
+    sha256: f1e4c2668c457081d3e9c6fbd971b8a05333240cffbdd0ab9199af0f29cd7051
   snapshot_url: https://snapshots.polkachu.com/snapshots/humans/humans_9428312.tar.lz4
 
 gravity:
   chain_id: gravity-bridge-3
   validator:
     version: v1.14.5
+    sha256: 08ff710ddbab453e72c0741b95f81c88cc33d764edf5eba63dcb738bad01aceb
   snapshot_url: https://snapshots.polkachu.com/snapshots/gravity/gravity_15740467.tar.lz4
   orchestrator:
     version: v1.14.5
@@ -65,6 +71,7 @@ sommelier:
   chain_id: sommelier-3
   validator:
     version: v10.0.2
+    sha256: d3ffbbd57521bf6db049a24ea8439d22a1f49ccecada681d051099b9cecadd3e
   snapshot_url: https://snapshots.polkachu.com/snapshots/sommelier/sommelier_18741706.tar.lz4
   orchestrator:
     version: v4.2.7
@@ -77,6 +84,7 @@ ixo:
   chain_id: ixo-5
   validator:
     version: v8.0.0
+    sha256: 41610d9e446d9ebee18f28714da6cdb245129117409f9f4c761cd79879729e0e
     wasmvm:
       version: v1.5.4
   snapshot_url: https://server-1.stavr.tech/Mainnet/Ixo/ixo-snap-2.tar.lz4
@@ -85,10 +93,12 @@ terra:
   chain_id: phoenix-1
   validator:
     version: v2.22.0
+    sha256: 4e4786a4e8545061203dce3b14652e2787f5d3cd2e0952b0b1e8e10cecdf7e98
     wasmvm:
       version: v2.2.9
   fullnode:
     version: v2.22.0
+    sha256: 4e4786a4e8545061203dce3b14652e2787f5d3cd2e0952b0b1e8e10cecdf7e98
     wasmvm:
       version: v2.2.9
   snapshot_url: https://snapshots.polkachu.com/snapshots/terra/terra_14374222.tar.lz4
@@ -97,6 +107,7 @@ passage:
   chain_id: passage-2
   validator:
     version: v4.1.0
+    sha256: cad371406cac00cfe6ef99400d8c179f1812743a90fd2ce52db0987fff213885
     wasmvm:
       version: v2.2.9
   snapshot_url: https://snapshots.polkachu.com/snapshots/passage/passage_12539367.tar.lz4
@@ -105,6 +116,7 @@ lumera:
   chain_id: lumera-mainnet-1
   validator:
     version: v1.23.0
+    sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
     wasmvm:
       version: v3.0.8
   snapshot_url: https://snapshots.polkachu.com/snapshots/lumera/lumera_863081.tar.lz4
@@ -114,6 +126,7 @@ lumera:
     grpc_addr: localhost:15090
   fullnode:
     version: v1.23.0
+    sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
     wasmvm:
       version: v3.0.8
 
@@ -122,6 +135,7 @@ cosmoshub:
   genesis_url: https://server-1.itrocket.net/mainnet/cosmoshub/genesis.json
   validator:
     version: v29.2.0
+    sha256: 0ea4213c8aa73e541f533671ca75d7e41d957ccbc59e81eaee39b3ade8f4caaf
     wasmvm:
       version: v2.3.6
   snapshot_url: https://snapshots.polkachu.com/snapshots/cosmos/cosmos_33189656.tar.lz4

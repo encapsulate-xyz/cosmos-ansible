@@ -4,6 +4,7 @@ c4e:
   chain_id: babajaga-1
   validator:
     version: v1.4.0
+    sha256: 88a697209e815e31ca422d42f1726ba87cada3904202bbe6994e06db2144e6c0
     wasmvm:
       version: v1.5.2
   snapshot_url: https://snapshots-testnet.stake-town.com/c4e/babajaga-1_latest.tar.lz4
@@ -39,6 +40,7 @@ pell:
   chain_id: ignite_186-1
   validator:
     version: v1.4.2
+    sha256: cdda4e969755b55c0a5c6bd93708309c013f38bdcae37b137811cb2555bff4e9
     wasmvm:
       version: v2.1.2
   snapshot_url: https://ss-t.pell.nodestake.org/2024-12-23_pell_241564.tar.lz4
@@ -47,6 +49,7 @@ lumera:
   chain_id: lumera-testnet-2
   validator:
     version: v1.23.0
+    sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
     wasmvm:
       version: v3.0.8
   snapshot_url: https://snapshots.polkachu.com/testnet-snapshots/lumera/lumera_712731.tar.lz4
@@ -60,6 +63,7 @@ terra:
   chain_id: pisco-1
   validator:
     version: v2.20.0
+    sha256: 1fcb6c616e1cae83ad9083b904ac27b0b1290c1b4352f45295915a610143f563
     wasmvm:
       version: v2.2.8
   snapshot_url: https://snapshots.polkachu.com/testnet-snapshots/terra/terra_18175931.tar.lz4
@@ -68,6 +72,7 @@ cosmoshub:
   chain_id: provider
   validator:
     version: v29.2.0
+    sha256: 0ea4213c8aa73e541f533671ca75d7e41d957ccbc59e81eaee39b3ade8f4caaf
     wasmvm:
       version: v2.3.6
   snapshot_url: https://snapshots.polkachu.com/testnet-snapshots/cosmos/cosmos_19216907.tar.lz4

@@ -1,6 +1,7 @@
 ---
 # Stages the chain's binary from where node_release[project] in vars/main.yml says it is: the release under
-# source_url, or the secret build under the private source URL with fetch_secret_binaries.
+# source_url, checked against <project>.<type>.sha256, or the secret build under the private source URL with
+# fetch_secret_binaries.
 - name: Install the binary
   vars:
     node_release_secret: "{{ fetch_secret_binaries | default(false) | bool and node_release[project].secret is defined }}"
@@ -23,6 +24,7 @@
       ansible.builtin.get_url:
         url: "{{ node_release_url }}"
         dest: "{{ node_release_file }}"
+        checksum: "{{ omit if node_release_secret else 'sha256:' ~ lookup('vars', project)[type].sha256 }}"
         owner: root
         group: root
         mode: "0644"
