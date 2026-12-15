@@ -6,8 +6,8 @@
   vars:
     allowed_node_types: [validator, fullnode]
     # `version` doesn't print the pinned version here: agd prints its package version (0.36.0-u23.1), not the
-    # agoric-upgrade tag, humans pins a branch, and lumera's source is private, so what lumerad prints is unknown
-    unchecked_version_projects: [agoric, humans, lumera]
+    # agoric-upgrade tag, and lumera's source is private, so what lumerad prints is unknown
+    unchecked_version_projects: [agoric, lumera]
   vars_files:
     - group_vars/ports.yml
     - group_vars/all.yml
