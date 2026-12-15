@@ -61,7 +61,7 @@ lumera:
 terra:
   chain_id: pisco-1
   validator:
-    version: v2.20.0
+    version: v2.22.2-rc
     go:
       version: 1.23.5
     wasmvm:
