@@ -62,10 +62,10 @@ lumera:
 terra:
   chain_id: pisco-1
   validator:
-    version: v2.20.0
-    sha256: 1fcb6c616e1cae83ad9083b904ac27b0b1290c1b4352f45295915a610143f563
+    version: v2.22.2-rc
+    sha256: 24316f50d77402dd996d0e3d0a97591cb32c808d0f842bc12bc819ea49446d65
     wasmvm:
-      version: v2.2.8
+      version: v2.2.11
   snapshot_url: https://snapshots.polkachu.com/testnet-snapshots/terra/terra_18175931.tar.lz4
 
 cosmoshub:
