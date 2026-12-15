@@ -92,15 +92,15 @@ ixo:
 terra:
   chain_id: phoenix-1
   validator:
-    version: v2.22.0
-    sha256: 4e4786a4e8545061203dce3b14652e2787f5d3cd2e0952b0b1e8e10cecdf7e98
+    version: v2.22.1
+    sha256: 82a1dc3ca4dc6d12f1e970dfe83d0577b85e29ef0a31903d392f7b137e560e57
     wasmvm:
-      version: v2.2.9
+      version: v2.2.11
   fullnode:
-    version: v2.22.0
-    sha256: 4e4786a4e8545061203dce3b14652e2787f5d3cd2e0952b0b1e8e10cecdf7e98
+    version: v2.22.1
+    sha256: 82a1dc3ca4dc6d12f1e970dfe83d0577b85e29ef0a31903d392f7b137e560e57
     wasmvm:
-      version: v2.2.9
+      version: v2.2.11
   snapshot_url: https://snapshots.polkachu.com/snapshots/terra/terra_14374222.tar.lz4
 
 passage:
@@ -119,9 +119,9 @@ lumera:
     sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
     wasmvm:
       version: v3.0.8
-  snapshot_url: https://snapshots.polkachu.com/snapshots/lumera/lumera_863081.tar.lz4
+  snapshot_url: https://snapshots.polkachu.com/snapshots/lumera/lumera_8196114.tar.lz4
   supernode:
-    version: v2.0.0-alpha
+    version: v2.8.0
     identity:
     grpc_addr: localhost:15090
   fullnode:

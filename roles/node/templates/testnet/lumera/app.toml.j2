@@ -305,7 +305,7 @@ enable = true
 address = "{{ node_type_settings.execution_rpc.address[type] }}:{{ execution_rpc_port }}"
 
 # Address defines the EVM WebSocket server address to bind to.
-ws-address = "{{ node_type_settings.execution_rpc.address[type] }}:{{ execution_websocket_port }}"
+ws-address = "{{ node_type_settings.execution_websocket.address[type] }}:{{ execution_websocket_port }}"
 
 # WSOrigins defines the allowed origins for WebSocket connections.
 # Example: ["localhost", "127.0.0.1", "myapp.example.com"]
@@ -416,3 +416,15 @@ entry-ttl = "5m"
 # When set, X-Forwarded-For and X-Real-IP headers are only trusted from these sources.
 # When empty (default), client IP is always derived from the socket peer address.
 trusted-proxies = ""
+
+[lumera.precisebank-check]
+# Node-local monitoring of the x/precisebank reserve that backs fractional
+# (sub-ulume) balances. Every interval-blocks blocks the node checks, read-only
+# in EndBlock, that the reserve exactly backs all fractional balances plus the
+# remainder and that every stored amount is valid. A failure is logged at error
+# level and counted in the precisebank.reserve_check.failures telemetry counter.
+# The check never writes state, never halts the node and does not affect
+# consensus, so each node may set this independently. Each run costs one scan
+# of the accounts holding a fractional balance.
+# 0 disables the check (default).
+interval-blocks = 0

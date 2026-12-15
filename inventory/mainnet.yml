@@ -84,10 +84,12 @@ all:
       hosts:
         ts.validator.lumera.mainnet.encapsulate.xyz:
           type: validator
+          execution_client: true
         supernode.lumera.mainnet.encapsulate.xyz:
           type: supernode
         ts.fullnode.lumera.mainnet.encapsulate.xyz:
           type: fullnode
+          execution_client: true
     cosmoshub:
       hosts:
         ts.validator.cosmoshub.mainnet.encapsulate.xyz:
