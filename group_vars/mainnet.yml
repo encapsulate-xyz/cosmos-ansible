@@ -115,7 +115,7 @@ passage:
 lumera:
   chain_id: lumera-mainnet-1
   validator:
-    version: v1.23.0
+    version: v1.23.0-hotfix.1
     sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
     wasmvm:
       version: v3.0.8
@@ -125,7 +125,7 @@ lumera:
     identity:
     grpc_addr: localhost:15090
   fullnode:
-    version: v1.23.0
+    version: v1.23.0-hotfix.1
     sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
     wasmvm:
       version: v3.0.8
