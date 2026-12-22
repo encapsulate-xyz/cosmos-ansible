@@ -116,7 +116,7 @@ lumera:
   chain_id: lumera-mainnet-1
   validator:
     version: v1.23.0-hotfix.1
-    sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
+    sha256: a3d9296e9e8483109d44af36a701bd8b3f6b8c16a59ebeff059ec68cd77d2629
     wasmvm:
       version: v3.0.8
   snapshot_url: https://snapshots.polkachu.com/snapshots/lumera/lumera_8196114.tar.lz4
@@ -126,7 +126,7 @@ lumera:
     grpc_addr: localhost:15090
   fullnode:
     version: v1.23.0-hotfix.1
-    sha256: 127951038e0029ffb9dda40087ad43583390083f77c430fb84123485c03044dc
+    sha256: a3d9296e9e8483109d44af36a701bd8b3f6b8c16a59ebeff059ec68cd77d2629
     wasmvm:
       version: v3.0.8
 
