@@ -63,7 +63,7 @@ all:
           type: validator
         ts.orchestrator.sommelier.mainnet.encapsulate.xyz:
           type: orchestrator
-          orchestrator_address: "sommelier1v78rxsl5ycptaq2dq5mu6ftzqcgk2aqtp2ghsp"
+          orchestrator_address: "somm1v78rxsl5ycptaq2dq5mu6ftzqcgk2aqtfx4ryr"
         ts.steward.sommelier.mainnet.encapsulate.xyz:
           type: steward
     ixo:
