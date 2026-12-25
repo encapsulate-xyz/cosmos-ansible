@@ -20,7 +20,7 @@ architecture_map:
 
 monitor_server_dns: h1-finland-hub-monitor.crane-goldeye.ts.net
 pushgateway_dns: h1-finland-hub-monitor.crane-goldeye.ts.net/pushgateway
-orchestrator_metrics_dns: server.api.encapsulate.xyz
+orchestrator_metrics_dns: ts.api.encapsulate.xyz:5000
 
 domain_regex: ^([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}$
 
